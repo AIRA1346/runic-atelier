@@ -22,3 +22,12 @@
 @media(max-width:900px){.contact{grid-template-columns:1fr}.contact-content{margin-top:15px}}
 @media(max-width:680px){.contact{padding-bottom:50px}.contact-content{display:block;margin-top:12px}.contact-mail{font-size:22px}.contact-list{margin-top:28px}.project-links{gap:14px 24px}}
 .approach{border-bottom:1px solid var(--line)}
+
+/* Language switch (KO / EN). */
+.footer-brand>span>span[data-i18n]{display:inline;font:inherit;letter-spacing:inherit;color:inherit;margin:0}
+.lang-switch{display:flex;align-items:center;border:1px solid var(--line);margin-left:28px}.lang-switch button{background:none;border:0;padding:7px 11px;font-size:11px;letter-spacing:.02em;color:var(--muted);cursor:pointer;line-height:1}.lang-switch button+button{border-left:1px solid var(--line)}.lang-switch button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.lang-switch button:hover{color:var(--ink)}.lang-switch button[aria-pressed="true"]:hover{color:var(--paper)}
+@media(max-width:900px){.lang-switch{margin-left:auto}}
+@media(max-width:680px){.lang-switch{margin-left:auto;margin-right:-14px}.lang-switch button{padding:9px 9px;font-size:11px}}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] .principle h3,html[lang="en"] .concept-title h3,html[lang="en"] .project-lead{letter-spacing:-.02em}
+@media(max-width:680px){.header-inner{gap:10px}.lang-switch{margin-right:0}}
+.button>span[data-i18n],.concept-link>span[data-i18n],.back-top>span[data-i18n],.project-link>span[data-i18n]{font-size:inherit;font-weight:inherit;line-height:inherit;transform:none!important}
